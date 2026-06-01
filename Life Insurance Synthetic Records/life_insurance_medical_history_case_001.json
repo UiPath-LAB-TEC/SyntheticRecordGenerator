@@ -1,0 +1,319 @@
+{
+  "document": {
+    "title": "Synthetic Medical History Packet - Life Insurance Underwriting",
+    "document_id": "LI-SYN-MH-0001",
+    "generated_on": "2026-05-27",
+    "purpose": "Demo underwriting risk-evaluation document for synthetic data workflows.",
+    "synthetic_notice": "Synthetic record for testing/demo only. Not for clinical care, legal use, or actual underwriting."
+  },
+  "applicant": {
+    "name": "Jordan Ellis",
+    "dob": "1974-09-18",
+    "age": "51",
+    "sex": "Male",
+    "application_id": "LI-SYN-2026-001",
+    "mrn": "SYN-LIFE-0001",
+    "address": "4428 Orchard Glen Ave, Dayton, OH 45429",
+    "occupation": "Regional logistics supervisor",
+    "requested_coverage": "$750,000 / 20-year term",
+    "primary_care": "Riverside Family Medicine",
+    "last_exam": "2026-05-15"
+  },
+  "risk_summary": {
+    "demo_risk_band": "Moderate to elevated",
+    "risk_drivers": [
+      "Type 2 diabetes mellitus with improving but above-goal A1c.",
+      "Class II obesity with body mass index above 35 kg/m2.",
+      "Controlled hypertension and hyperlipidemia on medication.",
+      "Stable chronic kidney disease stage 3a with albuminuria.",
+      "Severe obstructive sleep apnea with documented CPAP adherence.",
+      "Former tobacco use with negative nicotine screen in 2026.",
+      "Premature coronary artery disease in father."
+    ],
+    "protective_factors": [
+      "No documented myocardial infarction, stroke, heart failure, cancer, or chronic liver disease.",
+      "Stress echocardiogram in 2025 showed normal ejection fraction and no inducible ischemia.",
+      "LDL cholesterol controlled on statin therapy.",
+      "Regular primary-care follow-up with medication adherence documented."
+    ],
+    "underwriter_flags": [
+      "Verify tobacco abstinence duration with carrier-specific rules.",
+      "Review diabetes control trend and kidney markers at next renewal interval.",
+      "Confirm CPAP adherence and absence of excessive daytime sleepiness."
+    ]
+  },
+  "conditions": [
+    {
+      "condition": "Type 2 diabetes mellitus",
+      "onset": "2018",
+      "status": "Active, improving control",
+      "details": "A1c improved from 8.9% to 7.6% over 18 months on metformin and semaglutide. Mild albuminuria noted."
+    },
+    {
+      "condition": "Hypertension",
+      "onset": "2016",
+      "status": "Controlled",
+      "details": "Recent office blood pressures generally 126-132/76-82 on losartan/HCTZ."
+    },
+    {
+      "condition": "Hyperlipidemia",
+      "onset": "2017",
+      "status": "Controlled",
+      "details": "LDL 74 mg/dL on atorvastatin 40 mg nightly."
+    },
+    {
+      "condition": "Class II obesity",
+      "onset": "Longstanding",
+      "status": "Active, modest weight loss",
+      "details": "Weight decreased from 268 lb to 252 lb since 2024. Height 5 ft 11 in."
+    },
+    {
+      "condition": "Obstructive sleep apnea",
+      "onset": "2022",
+      "status": "Treated",
+      "details": "Baseline AHI 31/hr; CPAP download shows 83% nights over 4 hours."
+    },
+    {
+      "condition": "Chronic kidney disease stage 3a",
+      "onset": "2025",
+      "status": "Stable",
+      "details": "Creatinine 1.42 mg/dL, eGFR 58 mL/min/1.73m2, urine albumin/creatinine ratio 74 mg/g."
+    },
+    {
+      "condition": "Depression, recurrent mild",
+      "onset": "2020",
+      "status": "Stable",
+      "details": "Stable on sertraline; no psychiatric hospitalization or self-harm history documented."
+    }
+  ],
+  "medications": [
+    [
+      "Metformin ER",
+      "1,000 mg",
+      "Twice daily",
+      "Diabetes"
+    ],
+    [
+      "Semaglutide",
+      "1 mg",
+      "Weekly",
+      "Diabetes/weight"
+    ],
+    [
+      "Losartan/HCTZ",
+      "100/12.5 mg",
+      "Daily",
+      "Blood pressure"
+    ],
+    [
+      "Atorvastatin",
+      "40 mg",
+      "Nightly",
+      "Cholesterol"
+    ],
+    [
+      "Sertraline",
+      "50 mg",
+      "Daily",
+      "Depression"
+    ],
+    [
+      "Omeprazole",
+      "20 mg",
+      "Daily as needed",
+      "GERD"
+    ],
+    [
+      "Albuterol inhaler",
+      "90 mcg",
+      "As needed",
+      "Mild intermittent wheeze"
+    ]
+  ],
+  "allergies": [
+    [
+      "Penicillin",
+      "Rash in childhood; no anaphylaxis documented"
+    ],
+    [
+      "Lisinopril",
+      "Cough"
+    ]
+  ],
+  "vitals": [
+    [
+      "2024-10-09",
+      "142/88",
+      "268 lb",
+      "37.4",
+      "Initial obesity medicine consult"
+    ],
+    [
+      "2025-05-13",
+      "132/82",
+      "261 lb",
+      "36.4",
+      "Lifestyle plan reinforced"
+    ],
+    [
+      "2025-12-02",
+      "128/78",
+      "256 lb",
+      "35.7",
+      "Semaglutide dose stable"
+    ],
+    [
+      "2026-05-15",
+      "126/76",
+      "252 lb",
+      "35.1",
+      "Annual exam"
+    ]
+  ],
+  "labs": [
+    [
+      "A1c",
+      "2024-10-09",
+      "8.9%",
+      "Above goal"
+    ],
+    [
+      "A1c",
+      "2025-05-13",
+      "8.2%",
+      "Improving"
+    ],
+    [
+      "A1c",
+      "2026-05-15",
+      "7.6%",
+      "Improving; still above goal"
+    ],
+    [
+      "LDL-C",
+      "2026-05-15",
+      "74 mg/dL",
+      "Controlled on statin"
+    ],
+    [
+      "Creatinine",
+      "2026-05-15",
+      "1.42 mg/dL",
+      "Stable CKD 3a range"
+    ],
+    [
+      "eGFR",
+      "2026-05-15",
+      "58 mL/min/1.73m2",
+      "Stable"
+    ],
+    [
+      "Urine ACR",
+      "2026-05-15",
+      "74 mg/g",
+      "Moderately increased albuminuria"
+    ],
+    [
+      "Nicotine/cotinine",
+      "2026-05-15",
+      "Negative",
+      "Supports abstinence"
+    ],
+    [
+      "PSA",
+      "2026-05-15",
+      "1.1 ng/mL",
+      "Within expected range"
+    ]
+  ],
+  "diagnostics": [
+    {
+      "date": "2025-11-02",
+      "study": "Stress echocardiogram",
+      "result": "LVEF 61%, no inducible ischemia, normal wall motion."
+    },
+    {
+      "date": "2025-11-02",
+      "study": "Emergency department ECG/troponins",
+      "result": "Normal sinus rhythm; serial troponins negative during chest-pain evaluation."
+    },
+    {
+      "date": "2022-08-21",
+      "study": "Sleep study",
+      "result": "Severe obstructive sleep apnea, AHI 31/hr, oxygen nadir 84%; CPAP prescribed."
+    },
+    {
+      "date": "2024-04-18",
+      "study": "Colonoscopy",
+      "result": "One 6 mm tubular adenoma removed; repeat recommended in 2029."
+    }
+  ],
+  "encounters": [
+    {
+      "date": "2026-05-15",
+      "type": "Annual primary-care exam",
+      "summary": "No chest pain, dyspnea, syncope, or neurologic deficits. Medication adherence documented. Foot exam normal."
+    },
+    {
+      "date": "2025-11-02",
+      "type": "Emergency department observation",
+      "summary": "Atypical chest pain after heavy meal. Cardiac workup negative; discharged with outpatient follow-up."
+    },
+    {
+      "date": "2023-06-18",
+      "type": "Inpatient admission",
+      "summary": "Community-acquired pneumonia treated with ceftriaxone/azithromycin; discharged after two midnights without oxygen."
+    },
+    {
+      "date": "2022-04-11",
+      "type": "Outpatient procedure",
+      "summary": "Right knee arthroscopy for meniscal tear. Uneventful anesthesia recovery."
+    }
+  ],
+  "social_history": {
+    "tobacco": "Former smoker, approximately 23 pack-years. Quit 2024-08-01. Nicotine/cotinine negative 2026-05-15.",
+    "alcohol": "3-4 standard drinks per week; no binge pattern documented.",
+    "substances": "Denies non-prescribed opioid, stimulant, or injection drug use.",
+    "exercise": "Walks 25-30 minutes four days per week; no exertional chest pain reported.",
+    "driving": "No DUI, syncope while driving, or seizure history documented."
+  },
+  "family_history": [
+    [
+      "Father",
+      "Myocardial infarction at 54; died at 61 from coronary disease"
+    ],
+    [
+      "Mother",
+      "Breast cancer survivor, hypertension"
+    ],
+    [
+      "Brother",
+      "Type 2 diabetes mellitus, obesity"
+    ]
+  ],
+  "preventive_care": [
+    [
+      "Immunizations",
+      "Influenza 2025, COVID booster 2025, pneumococcal 2024"
+    ],
+    [
+      "Cancer screening",
+      "Colonoscopy 2024 with small adenoma removed; PSA 1.1 in 2026"
+    ],
+    [
+      "Diabetes surveillance",
+      "Retinal exam 2025 negative for retinopathy; foot exam normal 2026"
+    ]
+  ],
+  "aps": {
+    "physician": "Maya Iyer, MD",
+    "practice": "Riverside Family Medicine",
+    "records_reviewed": "Primary-care notes, ED observation report, lab trend, medication list, sleep-study summary.",
+    "statement": [
+      "Applicant is followed regularly for diabetes, hypertension, hyperlipidemia, obesity, obstructive sleep apnea, and stable CKD 3a.",
+      "No documented history of myocardial infarction, stroke, heart failure, cancer, chronic liver disease, seizure disorder, or disabling pulmonary disease.",
+      "Current clinical stability is fair, with risk concentrated in cardiometabolic disease burden and prior tobacco exposure."
+    ],
+    "signed_at": "2026-05-20 15:42"
+  }
+}
